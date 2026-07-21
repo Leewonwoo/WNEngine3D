@@ -1,0 +1,28 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+
+# Build outputs
+out/
+bin/
+obj/
+x64/
+Debug/
+Release/
+
+# Runtime captures and local profiling data
+captures/
+*.wpix
+*.pix3
+*.etl
+
+# Local assets that are not redistribution-safe
+assets/local/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp

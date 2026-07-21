@@ -1,0 +1,31 @@
+name: Graphics bug
+description: 재현 가능한 그래픽스 또는 DX12 검증 오류를 기록합니다.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 증상
+      description: 기대 결과와 실제 결과를 함께 적습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 재현 절차
+      description: 씬, 카메라, 빌드와 최소 재현 단계를 적습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: 진단 정보
+      description: Debug Layer 메시지, PIX 캡처, GPU/드라이버, 관련 resource state를 적습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: 현재 가설
+      description: 원인 후보와 이를 구분할 다음 실험을 적습니다.

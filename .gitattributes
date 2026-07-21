@@ -1,0 +1,12 @@
+* text=auto
+*.sln text eol=crlf
+*.vcxproj text eol=crlf
+*.filters text eol=crlf
+*.hlsl text eol=lf
+*.hlsli text eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.dds binary
+*.glb binary
+*.gltf text eol=lf
